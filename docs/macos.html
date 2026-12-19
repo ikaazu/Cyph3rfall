@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyph3rfall for macOS</title>
+  <meta name="description" content="Download Cyph3rfall 2.0.1 for macOS 14 or later. Explore the menu bar app, settings, release notes and installation guide.">
+  <meta property="og:title" content="Cyph3rfall for macOS">
+  <meta property="og:description" content="Download Cyph3rfall 2.0.1 for macOS 14 or later. Explore the menu bar app, settings, release notes and installation guide.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/ikaazu/Cyph3rfall/main/TestApp/Assets.xcassets/AppIcon.appiconset/icon_512x512.png">
+  <meta property="og:url" content="https://cyph3rfall.app/macos.html">
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/ikaazu/Cyph3rfall/main/TestApp/Assets.xcassets/AppIcon.appiconset/icon_32x32.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav aria-label="Platforms">
+  <a href="index.html">CYPHΞRFALL</a>
+  <a href="windows.html">Windows</a>
+  <a href="macos.html" aria-current="page">macOS</a>
+</nav>
+<hr class="divider">
+<main>
+<section id="macos-intro">
+  <p class="section-label">macOS 14+ &nbsp; / &nbsp; Version 2.0.1</p>
+  <h1 class="section-title">Cyph3rfall for macOS</h1>
+  <p>Run digital rain from your menu bar on Apple silicon and Intel Macs.</p>
+  <a class="btn-download" href="https://github.com/ikaazu/Cyph3rfall/releases/download/v2.0.1/Cyph3rfall-v2.0.1.dmg">Download macOS 2.0.1 DMG</a>
+  <div class="jump"><a href="#features">Features</a><a href="#install">Installation</a><a href="#requirements">Requirements</a><a href="#whats-new">What’s new</a></div>
+</section>
+<hr class="divider">
+<section id="features">
+  <p class="section-label">macOS · Features</p>
+  <h2 class="section-title">The Matrix screensaver I always wanted didn't exist.<br>So I built it.</h2>
+
+  <div class="screenshot-tabs" role="tablist" aria-label="Settings appearance">
+    <button class="screenshot-tab active" onclick="showTab(0)" aria-selected="true">Dark Mode</button>
+    <button class="screenshot-tab" onclick="showTab(1)" aria-selected="false">Light Mode</button>
+    <button class="screenshot-tab" onclick="showTab(2)" aria-selected="false">About</button>
+  </div>
+
+  <div class="screenshot-gallery" id="screenshotGallery">
+    <img class="active" src="settings-dark.png"
+      alt="Cyph3rfall Settings in dark mode — sidebar navigation showing General, Message, Clock, Import/Export, and About tabs; General tab open with Animation, Color, and Display &amp; Security sections; live rain preview on the right.">
+    <img src="settings-light.png"
+      alt="Cyph3rfall Settings in light mode — same sidebar layout with full macOS light appearance, demonstrating automatic adaptation to system theme.">
+    <img src="settings-about.png"
+      alt="About tab in Cyph3rfall Settings — app icon, version 2.0, Check for Updates button, tagline, website and contact links, credits, and copyright.">
+  </div>
+
+  <div class="features-grid">
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+      <div class="feature-title">Lives in the Menu Bar</div>
+      <p class="feature-desc">No Dock icon, no clutter. Access everything from the Ξ icon in your menu bar. Launches at login, stays out of the way.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
+      <div class="feature-title">Idle Activation</div>
+      <p class="feature-desc">Starts automatically after a configurable idle timeout — 1 minute to 30 minutes, or never. Also activates on system sleep.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></svg>
+      <div class="feature-title">Global Shortcut</div>
+      <p class="feature-desc">Record a system-wide keyboard shortcut to launch the screensaver instantly from any app, no menu required.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+      <div class="feature-title">Multi-Monitor</div>
+      <p class="feature-desc">Covers every connected display simultaneously, with smooth fade-in and fade-out transitions across all screens.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+      <div class="feature-title">9 Color Presets</div>
+      <p class="feature-desc">Green, Amber, Cyan, White, Purple, Blue, Red, Orange, and Pink. Each preset has a coordinated trail and head glyph colour.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a10 10 0 0 0-20 0"/><path d="M6 17a6 6 0 0 1 12 0"/><path d="M10 17a2 2 0 0 1 4 0"/></svg>
+      <div class="feature-title">Chromafall</div>
+      <p class="feature-desc">Give every falling stream its own randomly chosen colour. Re-randomised each time a stream wraps — always in motion.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1"/><path d="M12 20v1"/><path d="M3 12h1"/><path d="M20 12h1"/><path d="m18.364 5.636-.707.707"/><path d="m6.343 17.657-.707.707"/><path d="m5.636 5.636.707.707"/><path d="m17.657 17.657.707.707"/></svg>
+      <div class="feature-title">Spectrafall</div>
+      <p class="feature-desc">Slowly drift the entire rain through every colour preset in hue order — red, orange, amber, green, cyan, blue, amethyst, pink — blending smoothly between each. Three speeds. Starts from your current colour. Clock and message follow along.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>
+      <div class="feature-title">Message Overlay</div>
+      <p class="feature-desc">Hide a phrase in the rain. Characters materialise one by one as falling columns pass through them, then fade as a group. Includes built-in presets.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <div class="feature-title">Clock Overlay</div>
+      <p class="feature-desc">Display the time and date in any font installed on your Mac, subtly rendered over the rain. Font size varies slightly each minute to prevent screen burn without ever drifting off-centre.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      <div class="feature-title">Password Lock</div>
+      <p class="feature-desc">Require Touch ID, Face ID, or Apple Watch authentication to dismiss. Lock arms automatically once your idle threshold is met. This is a casual privacy lock — it keeps curious eyes out, not a determined attacker. Designed for awareness, not enforcement.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg>
+      <div class="feature-title">Deep Customisation</div>
+      <p class="feature-desc">Speed, density, glyph size, trail length, glow, Classic Dense Mode — tweak everything with a live preview in the settings panel.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+      <div class="feature-title">No Frameworks</div>
+      <p class="feature-desc">Pure Swift and AppKit. No third-party dependencies, no screensaver framework workarounds. Just a native Mac app doing its thing.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+      <div class="feature-title">Auto Update Check</div>
+      <p class="feature-desc">Checks GitHub for new releases on launch. When one is available, click the banner in the menu to download, install, and relaunch in one step — no browser or Finder required.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/></svg>
+      <div class="feature-title">Column Spacing</div>
+      <p class="feature-desc">Switch between Wide and Narrow column density. Narrow packs columns 25% closer together for a denser, more intense rain effect.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z"/><path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7"/><path d="M 7 17h.01"/><path d="m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8"/></svg>
+      <div class="feature-title">Clock Color Presets</div>
+      <p class="feature-desc">Optionally tie the clock overlay colour to your active rain preset. Toggle it on and the clock tints itself to match — toggle it off for the classic neutral white.</p>
+    </div>
+
+    <div class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v8"/><path d="m16 6-4 4-4-4"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 18h.01"/><path d="M10 18h.01"/></svg>
+      <div class="feature-title">Settings Backup</div>
+      <p class="feature-desc">Export your entire configuration to a JSON file and import it back any time. Great for backing up your setup or sharing settings between Macs.</p>
+    </div>
+
+  </div>
+
+  <!-- Chromafall showcase -->
+  <div class="screenshot-wrap" style="margin-top: 3rem;">
+    <img class="settings-screenshot" src="hero-chromafall.png"
+      alt="Cyph3rfall in Chromafall mode — every column in a different colour, with the clock overlay showing the time and date in the centre of the screen.">
+  </div>
+
+</section>
+
+<hr class="divider">
+
+<!-- ══ ABOUT ═════════════════════════════════════════════════ -->
+<div id="about">
+  <div id="about-inner">
+    <p class="section-label">The Story</p>
+    <h2 class="section-title">Built by a non-coder.<br>Powered by Claude.</h2>
+    <p class="section-body">
+      Cyph3rfall started as a simple question: why isn't there a good Matrix rain screensaver for modern macOS? I had used MatrixMania on Windows for years and missed that feeling. So I decided to build my own — the problem being that I'm not a software developer.
+    </p>
+
+    <blockquote class="quote-block">
+      Every feature in this app was conceived and directed by me, and implemented in close collaboration with
+      <strong>Claude Code</strong> by Anthropic. I described what I wanted in plain language.
+      Claude Code wrote the Swift, caught the bugs, and optimised the rendering. This is what building software
+      looks like when AI handles the code and a human handles the vision.
+      <br><br>
+      I think of it as <strong>dAId — Directed AI Development</strong>. Not vibe coding, where you blindly accept
+      whatever the AI produces. Not traditional development, where you write every line yourself. Something in
+      between: the human holds the vision, makes the decisions, and owns the product. The AI handles the
+      implementation. It is very much a work in progress — and that's exactly the point.
+    </blockquote>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ══ INSTALL ════════════════════════════════════════════════ -->
+<section id="install">
+  <p class="section-label">macOS · Installation</p>
+  <h2 class="section-title">Up and running<br>in under a minute.</h2>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">
+        <strong>Download</strong> <code>Cyph3rfall-v2.0.1.dmg</code> from the
+        <a href="https://github.com/ikaazu/Cyph3rfall/releases/latest" target="_blank" rel="noopener" style="color:var(--green-dim)">Releases page</a>.
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text"><strong>Open the DMG</strong> and drag <strong>Cyph3rfall.app</strong> to your <strong>/Applications</strong> folder.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text"><strong>Launch Cyph3rfall</strong> — the <strong>Ξ icon</strong> appears in your menu bar. Click it to start, configure, or enable Launch at Login.</div>
+    </div>
+  </div>
+
+  <div class="callout" style="border-color:rgba(0,224,20,0.2); background:rgba(0,56,5,0.15); color:var(--text);">
+    💡 <strong>Recommended:</strong> Go to <strong>System Settings → Screen Saver</strong> and set the screensaver to <strong>None</strong>. This prevents macOS from launching its own screensaver on top of Cyph3rfall.
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ══ REQUIREMENTS ═══════════════════════════════════════════ -->
+<section id="requirements">
+  <p class="section-label">macOS · Requirements</p>
+  <h2 class="section-title">What you need.</h2>
+  <ul class="req-list">
+    <li>macOS 14.0 Sonoma or later</li>
+    <li>Apple Silicon or Intel Mac</li>
+    <li>No additional software or frameworks required</li>
+    <li>For Touch ID / Apple Watch unlock: device must support biometric or Watch authentication</li>
+  </ul>
+
+  <p class="section-label" style="margin-top:2.5rem;">Tested on</p>
+  <ul class="req-list">
+    <li>MacBook Pro M5 — single display</li>
+    <li>Mac Mini M4 — dual display (4K + 1440p high-refresh rate)</li>
+  </ul>
+</section>
+
+<hr class="divider">
+<section id="whats-new">
+  <p class="section-label">macOS · What's New</p>
+  <h2 class="section-title">Version 2.0.1</h2>
+  <p class="section-body">A security &amp; robustness patch on top of 2.0's full settings redesign, system font picker, and smoother multi-monitor performance.</p>
+
+  <div class="changelog">
+
+    <div class="changelog-item">
+      <svg class="changelog-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+      <div>
+        <div class="changelog-title">Security Hardening</div>
+        <p class="changelog-desc">Settings import now validates file size, JSON field types, and schema version before applying anything — malformed or oversized settings files are rejected with a clear error instead of being partially trusted. The DMG build script now verifies code signing, team identity, and hardened runtime before packaging a release.</p>
+      </div>
+    </div>
+
+    <div class="changelog-item">
+      <svg class="changelog-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg>
+      <div>
+        <div class="changelog-title">Sidebar Navigation</div>
+        <p class="changelog-desc">Settings panel rebuilt with a macOS-style source list sidebar. General, Message, Clock, Import/Export, and About are now sidebar items — cleaner, more at home on macOS.</p>
+      </div>
+    </div>
+
+    <div class="changelog-item">
+      <svg class="changelog-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16"/><path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2"/><path d="M9 20h6"/></svg>
+      <div>
+        <div class="changelog-title">Any Font for the Clock</div>
+        <p class="changelog-desc">The clock font picker now opens the standard macOS font panel, giving you access to every font installed on your Mac — not just a fixed list of 13.</p>
+      </div>
+    </div>
+
+    <div class="changelog-item">
+      <svg class="changelog-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 10 2 2 4-4"/><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M12 17v4"/><path d="M8 21h8"/></svg>
+      <div>
+        <div class="changelog-title">Smoother Multi-Monitor</div>
+        <p class="changelog-desc">All displays are now driven by a single shared CVDisplayLink instead of one per screen. Tighter frame pacing and less CPU overhead on multi-monitor setups.</p>
+      </div>
+    </div>
+
+    <div class="changelog-item">
+      <svg class="changelog-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>
+      <div>
+        <div class="changelog-title">Full Changelog</div>
+        <p class="changelog-desc">Every version of Cyph3rfall is now documented at <a href="changelog.html#macos" style="color:var(--green-dim);">cyph3rfall.app/changelog.html</a>.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+<hr class="divider">
+<footer>
+  <div class="footer-links">
+    <a href="https://github.com/ikaazu/Cyph3rfall" target="_blank" rel="noopener">Source</a>
+    <a href="https://github.com/ikaazu/Cyph3rfall/releases" target="_blank" rel="noopener">Releases</a>
+    <a href="https://github.com/ikaazu/Cyph3rfall/issues" target="_blank" rel="noopener">Issues</a>
+    <a href="changelog.html#macos">Changelog</a>
+    <a href="privacy.html">Privacy &amp; Liability</a>
+    <a href="mailto:dev@cyph3rfall.app">Contact</a>
+  </div>
+  <p style="margin-top:0.4rem;">Made by <a href="https://gregstock.com" target="_blank" rel="noopener">Greg Stock</a> &nbsp;·&nbsp; Built with <a href="https://claude.ai/claude-code" target="_blank" rel="noopener">Claude Code</a> by Anthropic</p>
+  <p style="margin-top:0.6rem; font-size:0.78rem; opacity:0.5;">&copy; 2026 Greg Stock. All rights reserved.</p>
+</footer>
+<script>
+// Screenshot tab switcher
+function showTab(index) {
+  const tabs  = document.querySelectorAll('.screenshot-tab');
+  const imgs  = document.querySelectorAll('#screenshotGallery img');
+  tabs.forEach((t, i) => {
+    t.classList.toggle('active', i === index);
+    t.setAttribute('aria-selected', i === index ? 'true' : 'false');
+  });
+  imgs.forEach((img, i) => {
+    img.classList.toggle('active', i === index);
+  });
+}
+</script>
+</body>
+</html>
