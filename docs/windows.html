@@ -11,6 +11,29 @@
   <meta property="og:url" content="https://cyph3rfall.app/windows.html">
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/ikaazu/Cyph3rfall/main/TestApp/Assets.xcassets/AppIcon.appiconset/icon_32x32.png">
   <link rel="stylesheet" href="site.css">
+  <style>
+    .win-layout figcaption { text-align:center; }
+    .screenshot-tabs[hidden] { display:none; }
+    .screenshot-tabs { margin:1rem auto 0; flex-wrap:wrap; }
+    .screenshot-tab:not(.active) { color:#b8c9ba; }
+    .palette { display:flex; flex-wrap:wrap; gap:.75rem 1.4rem; margin:1.5rem 0; list-style:none; }
+    .palette li { display:flex; align-items:center; gap:.5rem; font-size:.9rem; }
+    .palette li::before { content:""; width:.85rem; height:.85rem; background:var(--ink); border-radius:50%; box-shadow:0 0 10px var(--ink); }
+    .features-grid { max-width:none; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:2rem; }
+    .feature-desc { color:#b9c4bb; }
+    .steps { list-style:none; margin-top:2rem; }
+    .step-text a, details a { color:var(--green); }
+    code { color:var(--head); overflow-wrap:anywhere; }
+    details { border-top:1px solid #234328; padding:1rem 0; }
+    summary { color:var(--head); font-weight:600; cursor:pointer; }
+    details p { margin-top:.6rem; max-width:74ch; }
+    @media(max-width:900px) { .features-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:620px) {
+      .features-grid { grid-template-columns:1fr; }
+      main section, #about-inner { padding:3rem 1.25rem; }
+      .jump { gap:.65rem 1rem; }
+    }
+  </style>
 </head>
 <body>
 <nav aria-label="Platforms">
@@ -25,25 +48,178 @@
   <h1 class="section-title" id="windows-title">Cyph3rfall for Windows</h1>
   <div class="win-layout">
     <div>
-      <p>Find Cyph3rfall alongside the built-in Windows screen savers. Rain flows in from the top of each display, lighting up your message one letter at a time.</p>
-      <p>Pick one of nine colors, mix streams with Chromafall or cycle through hues with Spectrafall. Adjust speed, density, trails and glow in the live preview.</p>
-      <p>Show a translucent clock and date, keep overlays on your main monitor, or bring over a visual profile from your Mac.</p>
+      <p>Digital rain falls from the top of every display. Hide a message in the streams, add a translucent clock or let the rain fill the screen on its own.</p>
+      <p>Cyph3rfall appears alongside the built-in choices in Windows Screen Saver Settings.</p>
       <a class="btn-download" id="win-download" href="https://github.com/ikaazu/Cyph3rfall-Windows/releases/download/v1.0/Cyph3rfall-Windows-1.0-x64.zip">Download Windows 1.0 ZIP</a>
-      <p id="win-status">Includes a signed screen saver and the .NET runtime.</p>
+      <p id="win-status">Includes the signed screen saver and .NET runtime.</p>
+      <div class="jump">
+        <a href="#features">Features</a><a href="#install">Installation</a>
+        <a href="#requirements">Requirements</a><a href="#help">FAQ</a>
+      </div>
     </div>
     <figure>
-      <a href="windows-dark.png"><img src="windows-dark.png" loading="lazy" alt="Windows settings in dark mode with a green rain preview and the Rain controls"></a>
-      <figcaption>Settings follow your Windows theme. <a href="windows-light.png">See light mode</a></figcaption>
+      <a id="full-image" href="windows-dark.png"><img id="preview" src="windows-dark.png" alt="Cyph3rfall Rain controls and live preview in Windows dark mode"></a>
+      <figcaption>
+        <noscript><a href="windows-light.png">View light mode</a></noscript>
+        <div class="screenshot-tabs" hidden role="group" aria-label="Settings screenshot">
+          <button class="screenshot-tab active" aria-pressed="true" data-mode="dark">Dark mode</button>
+          <button class="screenshot-tab" aria-pressed="false" data-mode="light">Light mode</button>
+        </div>
+        Settings follow your Windows theme. Select the image to enlarge it.
+      </figcaption>
     </figure>
   </div>
-  <h2 id="install">Install the Windows screen saver</h2>
-  <ol>
-    <li>Extract the entire ZIP and close Screen Saver Settings. The .NET runtime is included.</li>
-    <li>Right-click <strong>Install.cmd</strong> and choose <strong>Run as administrator</strong>. This copies Cyph3rfall.scr into the Windows System32 folder.</li>
-    <li>Search Start for <strong>Change screen saver</strong>. Select <strong>Cyph3rfall</strong>, open <strong>Settings</strong>, then click <strong>OK</strong> and <strong>Preview</strong>.</li>
-    <li>Choose the wait time and whether to require sign-in on resume. Click <strong>Apply</strong>.</li>
+</section>
+<hr class="divider">
+<section id="features">
+  <p class="section-label">Windows · Features</p>
+  <h2 class="section-title">Choose how the rain falls</h2>
+  <p class="section-body">Start with a single color, mix streams with Chromafall or let Spectrafall change the whole screen over time.</p>
+  <ul class="palette" aria-label="Rain colors">
+    <li style="--ink:rgb(0,224,20)">Green</li>
+    <li style="--ink:rgb(255,153,0)">Amber</li>
+    <li style="--ink:rgb(0,217,242)">Cyan</li>
+    <li style="--ink:rgb(204,204,204)">White</li>
+    <li style="--ink:rgb(148,46,224)">Purple</li>
+    <li style="--ink:rgb(26,102,255)">Blue</li>
+    <li style="--ink:rgb(235,20,20)">Red</li>
+    <li style="--ink:rgb(255,97,0)">Orange</li>
+    <li style="--ink:rgb(255,51,153)">Pink</li>
+  </ul>
+  <div class="features-grid">
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+      <h3 class="feature-title">Windows integration</h3>
+      <p class="feature-desc">Select Cyph3rfall in Screen Saver Settings. Windows controls the wait time and sign-in on resume. No tray app needs to run.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+      <h3 class="feature-title">Multiple displays</h3>
+      <p class="feature-desc">Rain falls on every monitor. On the Message tab, you can keep the clock, date and message on your main display.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
+      <h3 class="feature-title">Live preview</h3>
+      <p class="feature-desc">Try changes as you make them. Choose OK to save or Cancel to discard them. The settings window reopens where you left it.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+      <h3 class="feature-title">Single color</h3>
+      <p class="feature-desc">Choose one of the nine colors above for all streams. Each stream starts with a brighter glyph and leaves a fading trail.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a10 10 0 0 0-20 0"/><path d="M6 17a6 6 0 0 1 12 0"/><path d="M10 17a2 2 0 0 1 4 0"/></svg>
+      <h3 class="feature-title">Chromafall</h3>
+      <p class="feature-desc">Mix colors across the screen. Each stream picks a new random color when it returns to the top.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1"/><path d="M12 20v1"/><path d="M3 12h1"/><path d="M20 12h1"/><path d="m18.364 5.636-.707.707"/><path d="m6.343 17.657-.707.707"/><path d="m5.636 5.636.707.707"/><path d="m17.657 17.657.707.707"/></svg>
+      <h3 class="feature-title">Spectrafall</h3>
+      <p class="feature-desc">Shift the entire screen through eight hues. Choose Slow (90 seconds), Normal (45 seconds) or Fast (20 seconds). The settings preview cycles eight times faster.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg>
+      <h3 class="feature-title">Rain speed</h3>
+      <p class="feature-desc">Watch the first streams enter from the top. Slow runs at half speed, Normal at the standard speed and Fast at twice the speed.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/></svg>
+      <h3 class="feature-title">Density and spacing</h3>
+      <p class="feature-desc">Adjust glyph size, spacing and trail length. Classic dense mode uses one stream per column and shorter trails. Moving Density turns Classic off.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z"/><path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7"/><path d="M 7 17h.01"/><path d="m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8"/></svg>
+      <h3 class="feature-title">Soft glow</h3>
+      <p class="feature-desc">Add a halo around the leading glyphs and message letters. Turn glow off on the Rain tab for sharper edges.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>
+      <h3 class="feature-title">Hidden messages</h3>
+      <p class="feature-desc">Type up to 30 characters. Two-thirds down the screen, each passing stream lights up a letter. The full message fades, then repeats after eight seconds.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <h3 class="feature-title">Clock and date</h3>
+      <p class="feature-desc">A pale clock and a rain-colored date drift gently in the upper third. Choose a typeface and size, or let the rain show through the text.</p>
+    </article>
+    <article class="feature-card">
+      <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v8"/><path d="m16 6-4 4-4-4"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 18h.01"/><path d="M10 18h.01"/></svg>
+      <h3 class="feature-title">Portable profiles</h3>
+      <p class="feature-desc">Export the current preview as a JSON file. Import it on another PC or Mac. On Windows, review the preview and choose OK to keep it.</p>
+    </article>
+  </div>
+</section>
+<hr class="divider">
+<section id="install">
+  <p class="section-label">Windows · Installation</p>
+  <h2 class="section-title">Add Cyph3rfall to Windows</h2>
+  <p class="section-body"><strong>Want to try it first?</strong> Extract the ZIP and double-click <code>Cyph3rfall.scr</code> for a full-screen test. Press Esc or move the mouse to exit. Right-click the file and choose <strong>Configure</strong> to explore the settings before installing.</p>
+  <ol class="steps">
+    <li class="step"><span class="step-num" aria-hidden="true">1</span><div class="step-text"><strong>Extract the ZIP.</strong> Download <a href="https://github.com/ikaazu/Cyph3rfall-Windows/releases/download/v1.0/Cyph3rfall-Windows-1.0-x64.zip">Cyph3rfall for Windows 1.0</a>, choose <strong>Extract All</strong> and close Screen Saver Settings if it’s open.</div></li>
+    <li class="step"><span class="step-num" aria-hidden="true">2</span><div class="step-text"><strong>Install the screen saver.</strong> Right-click <code>Install.cmd</code> and choose <strong>Run as administrator</strong>. It copies <code>Cyph3rfall.scr</code> into the Windows System32 folder.</div></li>
+    <li class="step"><span class="step-num" aria-hidden="true">3</span><div class="step-text"><strong>Customize the rain.</strong> Search Start for <strong>Change screen saver</strong>. Choose <strong>Cyph3rfall</strong>, open <strong>Settings</strong> and click <strong>OK</strong> to save. Use <strong>Preview</strong> to try it full screen.</div></li>
+    <li class="step"><span class="step-num" aria-hidden="true">4</span><div class="step-text"><strong>Set the wait time.</strong> If you want Windows to require sign-in, select <strong>On resume, display logon screen</strong>. Click <strong>Apply</strong>. To test sign-in, let the timer expire. Preview only tests the visuals.</div></li>
   </ol>
 </section>
+<hr class="divider">
+<section id="requirements">
+  <p class="section-label">Windows · Requirements</p>
+  <h2 class="section-title">What you need</h2>
+  <ul class="req-list">
+    <li>Windows 11 on an x64 PC</li>
+    <li>Administrator access to install the screen saver</li>
+    <li>The ZIP includes .NET. The first launch may take a few seconds while it unpacks.</li>
+  </ul>
+</section>
+<hr class="divider">
+<section id="help">
+  <p class="section-label">Windows · FAQ</p>
+  <h2 class="section-title">Using Cyph3rfall</h2>
+  <details>
+    <summary>Why is color cycle speed missing?</summary>
+    <p>Choose Spectrafall on the Rain tab to see the color cycle speed. Rain speed controls how fast the glyphs fall in all three color modes.</p>
+  </details>
+  <details>
+    <summary>How do I match the clock to the rain?</summary>
+    <p>On the Clock tab, select <strong>Match the rain color preset or Spectrafall cycle color</strong>. The time uses the brighter stream highlight and the date uses the rain color. Turn off <strong>Let rain show through the time and date</strong> for solid text.</p>
+  </details>
+  <details>
+    <summary>Can I bring my settings over from a Mac?</summary>
+    <p>Export a visual profile as JSON on your Mac. On Windows, open <strong>Profiles</strong>, choose <strong>Import JSON</strong> and check the preview. Click <strong>OK</strong> to save. Review your message before sharing a profile with someone else.</p>
+  </details>
+  <details>
+    <summary>How do I update without losing my settings?</summary>
+    <p>Open <strong>About</strong> and choose <strong>Check for updates</strong>. Download the new ZIP from <a href="https://github.com/ikaazu/Cyph3rfall-Windows/releases">Windows releases</a>, close Screen Saver Settings and run the extracted installer as administrator. It replaces the screen saver and keeps your settings in <code>%APPDATA%\Cyph3rfall\settings.json</code>.</p>
+  </details>
+  <details>
+    <summary>How do I remove the screen saver?</summary>
+    <p>Choose another screen saver, click <strong>Apply</strong> and close Screen Saver Settings. With administrator access, delete only <code>%SystemRoot%\System32\Cyph3rfall.scr</code>. Your personal settings stay in your Windows profile.</p>
+  </details>
+</section>
+<hr class="divider">
+<div id="about">
+  <div id="about-inner">
+    <p class="section-label">The story · Windows 1.0</p>
+    <h2 class="section-title">Back to Windows</h2>
+    <p class="section-body">Greg Stock used MatrixMania for decades on Windows. When he missed its digital rain on macOS, he built Cyph3rfall. The first Windows edition brings the idea back to the screen saver selector where it started.</p>
+    <div class="jump"><a href="changelog.html#windows">Windows release notes</a><a href="#windows">Back to download ↑</a></div>
+  </div>
+</div>
+<script>
+  document.querySelector('.screenshot-tabs').hidden = false;
+  const modes = document.querySelectorAll('[data-mode]');
+  const preview = document.getElementById('preview');
+  const fullImage = document.getElementById('full-image');
+  modes.forEach(button => button.addEventListener('click', () => {
+    const mode = button.dataset.mode;
+    preview.src = fullImage.href = 'windows-' + mode + '.png';
+    preview.alt = 'Cyph3rfall Rain controls and live preview in Windows ' + mode + ' mode';
+    modes.forEach(item => {
+      item.classList.toggle('active', item === button);
+      item.setAttribute('aria-pressed', String(item === button));
+    });
+  }));
+</script>
 </main>
 <hr class="divider">
 <footer>
