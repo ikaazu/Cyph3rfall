@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy &amp; Liability — Cyph3rfall</title>
-  <meta name="description" content="Privacy policy and liability disclaimer for Cyph3rfall — Ambient Digital Rain for macOS.">
+  <meta name="description" content="Privacy policy and liability disclaimer for Cyph3rfall — Ambient Digital Rain for macOS and Windows.">
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/ikaazu/Cyph3rfall/main/TestApp/Assets.xcassets/AppIcon.appiconset/icon_32x32.png">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -206,20 +206,19 @@
 <main>
   <p class="page-label">Legal</p>
   <h1 class="page-title">Privacy &amp; Liability</h1>
-  <p class="page-updated">Last updated: May 2026</p>
+  <p class="page-updated">Last updated December 2026</p>
 
   <!-- ── Privacy ──────────────────────────────────────────── -->
   <div class="policy-section">
-    <h2>Privacy</h2>
+    <h2>Privacy on macOS</h2>
     <p>
       Cyph3rfall runs entirely on your Mac. It collects no analytics, no telemetry,
-      and no usage statistics of any kind. Nothing you do inside the app is ever
-      reported back anywhere.
+      and no usage statistics of any kind.
     </p>
     <p>
       All settings — idle timeout, colour preferences, glyph size, message text,
       shortcut keys, and everything else — are stored locally in macOS user defaults
-      on your own machine. They never leave your Mac.
+      on your own machine. You can export visual settings to share them.
     </p>
     <p>
       If you enable the password lock feature, authentication is handled entirely
@@ -227,11 +226,13 @@
       Apple Watch). Cyph3rfall never sees or stores your credentials.
     </p>
 
-    <div class="callout">
-      <strong>Short version:</strong> Cyph3rfall never sends anything to any server.
-      There are no accounts, no sign-ins, no cloud sync, and no third-party SDKs
-      embedded in the app.
-    </div>
+    <p>The Mac updater checks GitHub for releases. Your message and visual settings are not included in that check.</p>
+  </div>
+  <hr class="divider">
+  <div class="policy-section">
+    <h2>Privacy on Windows</h2>
+    <p>The Windows screen saver runs locally without analytics or telemetry. It saves settings, including your optional message, in your Windows user profile. Exported JSON profiles can include that message. Review them before sharing.</p>
+    <p>Choosing <strong>Check for updates</strong> in About requests release information from GitHub. The request includes the app version. Windows manages sign-in on resume and keeps your credentials separate from Cyph3rfall.</p>
   </div>
 
   <hr class="divider">
@@ -247,7 +248,7 @@
       These logs are outside my control and I do not receive them.
     </p>
     <p>
-      This site sets no cookies, runs no tracking scripts, and uses no third-party
+      The home page asks GitHub whether the Windows release is publicly available. This site sets no cookies, runs no tracking scripts, and uses no third-party
       analytics. The Matrix rain animation on the home page is pure JavaScript
       with no external dependencies.
     </p>
@@ -316,8 +317,9 @@
 <footer>
   <div class="footer-links">
     <a href="/">Home</a>
-    <a href="https://github.com/ikaazu/Cyph3rfall" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://github.com/ikaazu/Cyph3rfall/releases" target="_blank" rel="noopener">Releases</a>
+    <a href="https://github.com/ikaazu/Cyph3rfall" target="_blank" rel="noopener">Mac source</a>
+    <a href="index.html#windows">Windows</a>
+    <a href="https://github.com/ikaazu/Cyph3rfall/releases" target="_blank" rel="noopener">Mac releases</a>
     <a href="mailto:dev@cyph3rfall.app">Contact</a>
   </div>
   <p>Cyph3rfall is free and open source — MIT licensed.</p>
